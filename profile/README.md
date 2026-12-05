@@ -1,10 +1,10 @@
 # nfiop - NAND flash I/O platform
 
-`nfiop` is a research project in the field of NAND flash chips.
+`nfiop` is a project in the field of NAND flash chips.
 
 ## The mission
 
-This is a research project, with a goal of exploring the NAND flash world by providing documentation,
+`nfiop` is a research project, with a goal of exploring the NAND flash world by providing documentation,
 utilities and methods for handling NAND flash chips.
 
 Although this is a research project, the motivation behind this is to enhance understanding and
@@ -18,8 +18,9 @@ The project strives to:
   
   There's nothing out of the scope - if it's related to NAND flashes, it's probably something interesting enough
   to experiment on.
-- Provide excellent documenation on theory related to NAND flashes as well as manual pages for the project's
+- Provide excellent documentation on theory related to NAND flashes as well as manual pages for the project's
   utilities.
+- Provide commercial-grade solutions for various issues and problems related to NAND flash memories.
 
 ## Project Components
 
